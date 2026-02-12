@@ -1,0 +1,37 @@
+ 1) Descrição:
+Uma quantidade enorme de animais de rua especialmente cães e varios deles abandonados, tem gerado medo em alguns, 
+causado acidentes e até transmitido doenças. Que afeta diretamente todos em regiões populosas.
+
+2) Contexto:
+Região metropolitana.
+
+3) Afetados:
+Todos os redidentes/comerciantes locais, e também todos que tenham a nescessidade de transitar por tal local.
+
+4) Objetivos: 
+*Analizar dados de ongs e moradores locais
+*Descobrir onde costuma ter maior incidencia e pra onde migram.
+
+5) Dados nescessários:
+-Numéricos: quantificar os incidendes sejam eles; acidentes, doenças/possiveis focos, etc.
+-Categóricos: tipos de problemas mais recorrentes, clinicas, locais, atendimento, lares...
+-Temporais: horario de maior incidencia.
+
+6) Fontes:
+
+
+
+
+7) ETL nescessário:
+
+
+
+
+8) Qual melhoria e decisão os dados podem trazer?
+Identificr setores com maior demanda, horarios com maiores ocorrências.
+
+9) Impacto do projeto:
+Social/Econômico melhora a saúde e bem estar local, aumenta a segurança e o transito da região. Podendo ajudar assim o comércio local por exemplo.
+
+10) Pontos de atenção:
+Qualidade dos dados, local, atendimento, captura.
